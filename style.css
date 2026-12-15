@@ -3,7 +3,7 @@
    Tailwind handles layout/spacing. This file covers effects
    Tailwind cannot (or cannot easily) express: hexagon frames,
    hero glow, wave motifs, scroll-reveal, and slider motion.
-   ============================================================ */
+   ============================================================ */  
 
 :root {
   --red: #c41e24;
