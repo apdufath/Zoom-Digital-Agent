@@ -13,7 +13,7 @@
 .branding-card:hover {
   transform: translateY(-4px);
   border-color: rgba(196, 30, 36, 0.4);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28); 
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);  
 }
 
 .branding-card-media {
