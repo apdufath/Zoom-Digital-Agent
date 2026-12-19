@@ -4,7 +4,7 @@
    Tailwind cannot (or cannot easily) express: hexagon frames,
    hero glow, wave motifs, scroll-reveal, and slider motion.
    ============================================================ */  
-
+ 
 :root {
   --red: #c41e24;
   --red-bright: #e03a40; 
