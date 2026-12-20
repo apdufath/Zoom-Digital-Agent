@@ -3,7 +3,7 @@
    Nav toggle, theme toggle, smooth scroll, scroll-reveal,
    testimonial slider, back-to-top, contact form.
    ============================================================ */
-
+ 
 (function () {
   "use strict";
 
