@@ -6,7 +6,7 @@
   
 (function () {
   "use strict";
-
+ 
   const header = document.querySelector(".site-header");
   const hamburger = document.getElementById("menu-toggle");
   const mobilePanel = document.getElementById("mobile-menu");
